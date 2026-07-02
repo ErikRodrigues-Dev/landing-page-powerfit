@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background-color: #0F172A;
+    color: #F8FAFC;
+    
+    
+}
+
+h2{
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    background: linear-gradient(
+        90deg,
+        #38BDF8,
+        #06B6D4
+    );
+
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px;
+}
+
+.menu {    
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.menu-principal ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.menu-principal ul a {
+    color: #F8FAFC;
+}
+
+.menu-principal ul a:hover {
+    transition: 0.10 ease;
+    color: #CBD5E1;
+}
+
+.btn {
+    padding: 10px;
+    border-radius: 6px;
+    background-color: #38BDF8;
+    color: #F8FAFC;
+    font-size: 1.2rem;
+    font-weight: 800;
+    border: solid 2px;
+}
+
+.btn:hover {
+    transition: 0.10 ease;
+    background-color: #0d2b49;
+    color: #CBD5E1;
+}
+
+.top {
+    max-height: 900px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 35px;
+}
+
+.top .btns {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+}
+
+.top .btn {
+    width: 250px;
+   
+}
+
+.hero {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.hero .btns {
+    margin-top: 30px;
+}
+
+.np {
+    text-align: center;
+}
+
+.np .container{
+    max-width: 1600px;
+}
+
+.container-cards {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 80px;
+}
+
+.card {
+    background-color: #1E293B;
+    width: 340px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 2px solid #334155;
+    border-radius: 16px;
+    box-shadow: 10px 15px 5px 0px rgba(0, 0, 0, 0.3);
+    text-align: left;
+    transition: transform 0.7s ease;
+    
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.sub-titulo {
+    text-align: center;
+}
+
+.cta-btn {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+footer {
+    text-align: center;
+}
+
+
+@media screen and (max-width: 768px) {
+    .container-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 600px;
+        padding: 10px;
+        gap: 15px;
+
+    }
+    
+}
+
+@media screen and (max-width: 425px) {
+
+    h2 {
+        font-size: 3rem;
+
+    }
+
+    .logo {
+        display: none;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .menu a {
+        text-align: center;
+    }
+    
+   .btn {
+        font-size: 1rem;
+    }
+
+    .card {
+        width: 390px;
+    }
+    
+}
